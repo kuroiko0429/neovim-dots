@@ -1,0 +1,53 @@
+# Neovim config repository .gitignore
+
+# Swap / temp / backup files
+*.swp
+*.swo
+*.swn
+*.un~
+*.backup
+*.orig
+*.rej
+*.tmp
+
+# Vim/Neovim session / undo / backup dirs
+undo/
+backup/
+swap/
+sessions/
+
+# Neovim shada or state files (if used locally)
+.shada
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor temp / patch files
+*.patch
+
+# Local secrets / machine-specific overrides
+lua/local.lua
+secrets.lua
+*.env
+*.secret
+
+# Plugin installs (remove if you commit plugin directories)
+site/
+pack/
+plugged/
+
+# Build / dist artifacts
+dist/
+build/
+
+# If you want to keep plugin lockfiles for reproducibility, do NOT ignore them
+# e.g. keep lazy-lock.json committed
